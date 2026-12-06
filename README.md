@@ -28,6 +28,7 @@ Outil gratuit de [@tradingtchaba](https://www.instagram.com/tradingtchaba/).
    - **Mac** : ouvre Terminal, tape `cd ` (avec l'espace), glisse le dossier dans la fenêtre, Entrée. Puis tape `claude "démarre"` et Entrée.
 3. **La première fois**, Claude demande si tu fais confiance à ce dossier : réponds oui.
 4. **Branche TradingView** : Claude installe le connecteur officiel tout seul. Toi, tu tapes `/mcp`, tu choisis `mcp-tradingview`, et tu te connectes à ton compte TradingView dans le navigateur. Claude ne voit jamais ton mot de passe. Pas d'abonnement payant ? Saute cette étape.
+
 Ensuite, tape **`analyse l'or`**.
 
 ## 3. Ce que tu peux taper
