@@ -7,8 +7,11 @@
       "Bash(claude mcp list)",
       "Bash(claude mcp add --transport http mcp-tradingview https://mcp.tradingview.com/mcp)",
       "WebSearch",
-      "Write(analyses/**)",
-      "Write(config.json)"
+      "Edit(analyses/**)",
+      "Edit(config.json)",
+      "Bash(python --version)",
+      "Bash(python3 --version)",
+      "Bash(py --version)"
     ]
   }
 }
