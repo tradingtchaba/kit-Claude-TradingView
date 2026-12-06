@@ -1,6 +1,6 @@
 ---
 description: Analyse un marché avec TradingView (ou en mode gratuit), puis le sceptique attaque le plan. Exemple : /analyse or
-argument-hint: or | nasdaq | cac | eurusd | bitcoin | <symbole>
+argument-hint: or | nasdaq | cac | bitcoin | apple | tesla | eurusd | n'importe quel marché
 ---
 
 Analyse le marché : **$ARGUMENTS** (si vide, prends le premier marché de `config.json`, sinon l'or).
@@ -13,7 +13,7 @@ Analyse le marché : **$ARGUMENTS** (si vide, prends le premier marché de `conf
 | cac, cac 40 | `EURONEXT:PX1` | `^FCHI` |
 | eurusd, euro dollar | `FX:EURUSD` | `EURUSD=X` |
 | bitcoin, btc | `BITSTAMP:BTCUSD` | `BTC-USD` |
-Autre chose : `search_symbols` (1 appel) pour trouver le symbole TradingView.
+N'importe quel autre marché (actions, indices, crypto, matières premières, forex) : `search_symbols` (1 appel) pour trouver le symbole TradingView. En mode gratuit, utilise le symbole Yahoo Finance (ex. Apple `AAPL`, Tesla `TSLA`, LVMH `MC.PA`, Nvidia `NVDA`, ethereum `ETH-USD`, pétrole `CL=F`, argent `SI=F`, DAX `^GDAXI`).
 
 ## 2. Les données (4 appels maximum)
 **Si le connecteur `mcp-tradingview` répond** :

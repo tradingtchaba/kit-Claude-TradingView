@@ -1,6 +1,6 @@
 # Claude + TradingView
 
-**Tu tapes « analyse l'or ». Claude lit ton graphique TradingView, propose une entrée, un stop et un objectif, puis un sceptique attaque le plan avant que tu cliques.**
+**Tu tapes « analyse l'or », « analyse le Nasdaq », « analyse Tesla »... N'importe quel marché de TradingView : actions, indices, crypto, forex, matières premières. Claude lit le graphique, propose une entrée, un stop et un objectif, puis un sceptique attaque le plan avant que tu cliques.**
 Outil gratuit de [@tradingtchaba](https://www.instagram.com/tradingtchaba/).
 
 ## Démarrer en 3 clics
@@ -9,7 +9,7 @@ Outil gratuit de [@tradingtchaba](https://www.instagram.com/tradingtchaba/).
 2. **Ouvre le dossier avec [Claude Code](https://claude.com/claude-code)** : dans un terminal, va dans le dossier et tape `claude`.
 3. **Tape : `démarre`**. Claude installe tout seul le connecteur officiel TradingView. Toi, tu tapes juste `/mcp` et tu te connectes à ton compte TradingView.
 
-Ensuite : **`analyse l'or`**, `analyse le nasdaq`, `analyse le cac`... ou `/analyse eurusd`.
+Ensuite, **n'importe quel marché** : `analyse l'or`, `analyse le nasdaq`, `analyse le cac`, `analyse le bitcoin`, `analyse apple`, `analyse tesla`, `analyse eurusd`... ou `/analyse <symbole>`.
 
 ## Ce que tu reçois à chaque analyse
 

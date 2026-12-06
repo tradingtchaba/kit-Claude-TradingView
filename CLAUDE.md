@@ -1,6 +1,6 @@
 # Claude + TradingView
 
-Outil gratuit offert par @tradingtchaba (Instagram). Il branche Claude sur TradingView (connecteur officiel), puis analyse un marché quand l'utilisateur tape « analyse l'or », « analyse le Nasdaq »...
+Outil gratuit offert par @tradingtchaba (Instagram). Il branche Claude sur TradingView (connecteur officiel), puis analyse N'IMPORTE QUEL marché (actions, indices, crypto, forex, matières premières) quand l'utilisateur tape « analyse l'or », « analyse le Nasdaq », « analyse Tesla »...
 
 ## Règles absolues
 - AUCUN ordre de bourse. Ne te connecte à aucun courtier, ne demande aucun mot de passe ni aucune clé. Les conditions de TradingView interdisent aussi le trading automatique : rappelle-le si on te le demande.
