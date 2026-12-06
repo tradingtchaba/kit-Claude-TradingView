@@ -1,0 +1,6 @@
+{
+ "marches": ["or", "nasdaq"],
+ "risque_par_trade_pct": 0.5,
+ "style": "intraday",
+ "note": "Marchés : or, nasdaq, cac, eurusd, bitcoin, ou un symbole TradingView (ex. OANDA:XAUUSD)"
+}

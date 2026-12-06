@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python outils/marche.py:*)",
+      "Bash(python3 outils/marche.py:*)",
+      "Bash(py outils/marche.py:*)",
+      "Bash(claude mcp list)",
+      "Bash(claude mcp add --transport http mcp-tradingview https://mcp.tradingview.com/mcp)",
+      "WebSearch",
+      "Write(analyses/**)",
+      "Write(config.json)"
+    ]
+  }
+}
